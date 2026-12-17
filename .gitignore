@@ -1,0 +1,12 @@
+﻿debug/
+release/
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+ui_*.h
+Makefile*
+.qmake.stash
+.qtcreator/
+.qtc_clangd/
+*.pro.user
